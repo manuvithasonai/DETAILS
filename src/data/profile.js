@@ -1,6 +1,7 @@
 export const profile = {
   name: 'Sonai Manuvitha',
   initials: 'SM',
+  profileImage: '/profile.jpg',
   title: 'Aspiring Full Stack Developer',
   badge: 'AAROHAN AI Fellowship 2026',
   location: 'Visakhapatnam, Andhra Pradesh, India',
@@ -27,14 +28,20 @@ export const profile = {
     { group: 'Soft skills', items: ['TODO: add soft skills'] }
   ],
   projects: [
-    { name: 'AAROHAN Hackathon Project', subtitle: 'TODO: replace with the real project name', role: 'Team of 2, Full-stack developer', period: 'Aug 2026 - Present', description: 'TODO: Describe the problem solved, what you built, and the outcome in 2 to 3 lines.', technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'HTML', 'CSS'], code: 'https://github.com/manuvithasonai', demo: '', tags: ['React', 'Node.js', 'MongoDB'] }
+    { name: 'AAROHAN Hackathon Project', subtitle: 'TODO: replace with the real project name', role: 'Team of 2, Full-stack developer', period: 'Aug 2026 - Present', description: 'TODO: Describe the problem solved, what you built, and the outcome in 2 to 3 lines.', technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'HTML', 'CSS'], code: 'https://github.com/manuvithasonai', demo: '', tags: ['React', 'Node.js', 'MongoDB'] },
+    { name: 'Aarogya Dristi', subtitle: 'AI-powered oral health screening platform', role: 'Team of 2, Full-stack developer', period: 'Nov 2026', description: 'An AI-powered healthcare application that supports oral health awareness and early screening for oral cancer. Users can upload oral images, answer health-related questions, receive AI-assisted risk assessments, and connect with qualified doctors and nearby hospitals for further medical evaluation.', technologies: ['React', 'Node.js', 'HTML', 'CSS', 'MongoDB', 'Express'], code: 'https://github.com/manuvithasonai', demo: '', tags: ['React', 'Node.js', 'MongoDB'], kind: 'Full stack' },
+    { name: 'Timetable Scheduler', subtitle: 'Web-based academic scheduling application', role: 'Full-stack developer', period: 'Nov 2026', description: 'A web application for creating and managing academic timetables efficiently. It helps administrators organize classes, subjects, faculty, and schedules while preventing timetable conflicts and allows students and faculty to view daily and weekly schedules.', technologies: ['React.js', 'Vite', 'Node.js', 'Express.js', 'MongoDB', 'REST APIs', 'JWT Authentication'], code: 'https://github.com/manuvithasonai', demo: '', tags: ['React', 'Node.js', 'MongoDB'], kind: 'Full stack' },
+    { name: 'Make My Trip', subtitle: 'Travel planning web application', role: 'Frontend developer', period: 'Nov 2026', description: 'A travel planning application that helps users explore destinations, plan trips, manage travel schedules, and organize journeys. It provides an easy-to-use interface for discovering tourist attractions and creating memorable travel experiences.', technologies: ['HTML', 'CSS'], code: 'https://github.com/manuvithasonai', demo: '', tags: ['HTML', 'CSS'], kind: 'Frontend' },
+    { name: 'Split-Wise', subtitle: 'Expense-sharing web application', role: 'Full-stack developer', period: 'Nov 2026', description: 'An expense-sharing application for friends, roommates, and groups to record expenses, split bills, track individual contributions, and calculate who owes money to whom.', technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Node.js', 'Express.js', 'MongoDB'], code: 'https://github.com/manuvithasonai', demo: '', tags: ['React', 'JavaScript', 'Node.js', 'MongoDB'], kind: 'Full stack' }
   ],
   experience: [],
   experienceEmpty: 'Currently building hands-on experience through projects and the AAROHAN AI Fellowship 2026.',
   experienceHeading: 'Experience',
   experienceDescription: 'Learning by collaborating, building, and showing up for the work.',
   certifications: [
-    { name: 'HTML', issuer: 'Fynity Innovations', status: 'Verified', url: 'https://www.careerezi.com/verify/88de026cedcb4eb6886ad0923d785864' }
+    { name: 'HTML', issuer: 'Fynity Innovations', status: 'Verified', url: 'https://www.careerezi.com/verify/88de026cedcb4eb6886ad0923d785864' },
+    { name: 'TechA MERN', issuer: 'Infosys Springboard', status: 'Nov 2026 · Certificate', url: '' },
+    { name: 'TechA MERN', issuer: 'Infosys Springboard', status: 'Nov 2026 · Certificate', url: '' }
   ],
   achievements: [],
   showEmptyExperience: true,

@@ -37,6 +37,7 @@
 .hero__socials a:hover { color: var(--primary); border-color: var(--primary); transform: translateY(-2px); }
 .hero__visual { position: relative; display: grid; min-height: 430px; place-items: center; }
 .profile-placeholder { position: relative; z-index: 1; display: grid; place-items: center; width: clamp(240px, 28vw, 350px); aspect-ratio: 1; border: 1px solid color-mix(in srgb, var(--primary) 18%, var(--border)); border-radius: 48% 52% 55% 45% / 45% 44% 56% 55%; color: white; background: linear-gradient(145deg, #6366f1, #4f46e5 55%, #0f766e); box-shadow: 0 30px 80px color-mix(in srgb, var(--primary) 24%, transparent); transform: rotate(-4deg); }
+.profile-placeholder > img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; border-radius: inherit; transform: rotate(4deg) scale(1.04); }
 .profile-placeholder > span { font-size: clamp(5rem, 10vw, 8rem); font-weight: 700; letter-spacing: -.08em; transform: rotate(4deg); }
 .profile-placeholder__spark { position: absolute; top: 15%; right: 14%; font-size: 2rem; font-style: normal; color: #99f6e4; transform: rotate(4deg); }
 .hero__orbit { position: absolute; width: 390px; height: 390px; border: 1px solid color-mix(in srgb, var(--primary) 15%, transparent); border-radius: 50%; }
